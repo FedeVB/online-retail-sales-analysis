@@ -1,4 +1,6 @@
-\# Online Retail Sales Analysis
+!\[Monthly Sales](Screenshots/MonthlySales.png)
+
+# Online Retail Sales Analysis
 
 
 
