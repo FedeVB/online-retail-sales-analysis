@@ -1,5 +1,5 @@
-# Online Retail Sales Analysis
 ![Monthly Sales](Screenshots/MonthlySales.png)
+# Online Retail Sales Analysis
 
 End-to-end exploratory sales analysis of the **UCI Online Retail** dataset using Microsoft Excel, Pivot Tables, and Excel charts.
 
