@@ -21,9 +21,9 @@ Analyzes transactional retail data from December 2010 to December 2011 to evalua
 - **Monthly Sales Analysis:** Monthly revenue trend and seasonality chart.
 
 ## Visualizations
-![Sales by Country](Screenshots/SalesByCountry.png)
-![Product Analysis](Screenshots/ProductAnalysis.png)
-![Monthly Sales](Screenshots/MonthlySales.png)
+![Sales by Country](Screenshoots/SalesByCountry.png)
+![Product Analysis](Screenshoots/ProductAnalysis.png)
+![Monthly Sales](Screenshoots/MonthlySales.png)
 
 ## Key Findings (Update with final numbers)
 - **Total revenue:** ~10.64M in the monthly sales pivot (`~9.75M` in the country view — verify filters/exclusions).
